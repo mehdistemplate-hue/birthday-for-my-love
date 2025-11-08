@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, My Love ??</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+      background: #000;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+
+    section {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      text-align: center;
+      padding: 40px;
+      transition: background 0.6s ease-in-out;
+    }
+
+    h1, h2 {
+      font-family: 'Playfair Display', serif;
+      letter-spacing: 1px;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin-bottom: 20px;
+      line-height: 1.6;
+      opacity: 0.9;
+    }
+
+    /* Sections */
+    #hero {
+      background: url('https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=1950&q=80') center/cover no-repeat;
+      background-attachment: fixed;
+      color: white;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.4);
+    }
+
+    #story {
+      background: #111;
+    }
+
+    #reasons {
+      background: #1a1a1a;
+    }
+
+    #message {
+      background: #000;
+    }
+
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInUp 1.5s forwards;
+    }
+
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    footer {
+      padding: 30px;
+      background: #111;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+
+    .music-btn {
+      background: transparent;
+      border: 1px solid #fff;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 20px;
+      cursor: pointer;
+      margin-top: 20px;
+      transition: 0.3s;
+    }
+
+    .music-btn:hover {
+      background: white;
+      color: black;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <h1 class="fade-in">Happy Birthday, My Love ??</h1>
+    <p class="fade-in" style="animation-delay:0.3s;">Today is all about you — the light of my life, my best friend, my forever.</p>
+    <button class="music-btn fade-in" onclick="toggleMusic()">?? Play Music</button>
+  </section>
+
+  <!-- Story Section -->
+  <section id="story">
+    <h2 class="fade-in">Our Story</h2>
+    <p class="fade-in" style="animation-delay:0.2s;">From the moment I met you, everything changed. You’ve filled my world with love, laughter, and peace. Every memory with you is a page in my favorite story — ours.</p>
+  </section>
+
+  <!-- Reasons Section -->
+  <section id="reasons">
+    <h2 class="fade-in">Reasons I Love You</h2>
+    <p class="fade-in" style="animation-delay:0.2s;">Your kindness, your laughter, your strength — the way you see beauty in everything. You make life feel effortless and meaningful. Every heartbeat of mine whispers your name.</p>
+  </section>
+
+  <!-- Final Message -->
+  <section id="message">
+    <h2 class="fade-in">Forever Yours ??</h2>
+    <p class="fade-in" style="animation-delay:0.3s;">No matter how many birthdays come and go, my love for you only grows stronger. You’re my home, my heart, my everything.</p>
+  </section>
+
+  <footer>
+    Made with ?? by [Your Name] for [Her Name]
+  </footer>
+
+  <!-- Background Music -->
+  <audio id="bg-music" loop>
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_b8d76c7b02.mp3?filename=romantic-piano-112199.mp3" type="audio/mp3">
+  </audio>
+
+  <script>
+    const music = document.getElementById('bg-music');
+    let isPlaying = false;
+
+    function toggleMusic() {
+      if (isPlaying) {
+        music.pause();
+      } else {
+        music.play();
+      }
+      isPlaying = !isPlaying;
+    }
+  </script>
+
+</body>
+</html>
